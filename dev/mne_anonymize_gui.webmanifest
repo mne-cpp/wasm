@@ -1,0 +1,13 @@
+{
+    "name": "MNE Anonymize",
+    "short_name": "MNE Anonymize",
+    "description": "MNE Anonymize, part of MNE-CPP, in the browser",
+    "start_url": "mne_anonymize_gui.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#0b1220",
+    "theme_color": "#0b1220",
+    "icons": [
+        {"src": "mne_anonymize_gui.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"}
+    ]
+}

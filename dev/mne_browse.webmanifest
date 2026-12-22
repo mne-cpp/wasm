@@ -1,0 +1,13 @@
+{
+    "name": "MNE Browse",
+    "short_name": "MNE Browse",
+    "description": "MNE Browse, part of MNE-CPP, in the browser",
+    "start_url": "mne_browse.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#0b1220",
+    "theme_color": "#0b1220",
+    "icons": [
+        {"src": "mne_browse.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"}
+    ]
+}

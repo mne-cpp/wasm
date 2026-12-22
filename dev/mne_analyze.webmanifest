@@ -1,0 +1,13 @@
+{
+    "name": "MNE Analyze",
+    "short_name": "MNE Analyze",
+    "description": "MNE Analyze, part of MNE-CPP, in the browser",
+    "start_url": "mne_analyze.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#0b1220",
+    "theme_color": "#0b1220",
+    "icons": [
+        {"src": "mne_analyze.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"}
+    ]
+}
