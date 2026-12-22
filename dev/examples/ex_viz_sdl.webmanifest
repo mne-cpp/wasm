@@ -1,0 +1,13 @@
+{
+    "name": "MNE-CPP trace view",
+    "short_name": "MNE-CPP trace view",
+    "description": "The trace view of mne_viz drawn by its software renderer into the canvas, without Qt",
+    "start_url": "ex_viz_sdl.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#0b1220",
+    "theme_color": "#0b1220",
+    "icons": [
+        {"src": "ex_viz_sdl.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"}
+    ]
+}
