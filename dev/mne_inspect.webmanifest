@@ -1,0 +1,13 @@
+{
+    "name": "MNE Inspect",
+    "short_name": "MNE Inspect",
+    "description": "MNE Inspect, part of MNE-CPP, in the browser",
+    "start_url": "mne_inspect.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#0b1220",
+    "theme_color": "#0b1220",
+    "icons": [
+        {"src": "mne_inspect.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"}
+    ]
+}
